@@ -19,6 +19,9 @@
 !/tools/
 !/tools/secret-scan.sh
 !/tools/check.py
+!/deploy/openclaw-stickers/README.md
+!/deploy/openclaw-stickers/*.cjs
+!/deploy/openclaw-stickers/*.py
 
 # --- official bot code ---
 !/official-bot/official-ws-bridge.py
