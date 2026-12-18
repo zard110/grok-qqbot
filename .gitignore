@@ -22,6 +22,10 @@
 !/deploy/openclaw-stickers/README.md
 !/deploy/openclaw-stickers/*.cjs
 !/deploy/openclaw-stickers/*.py
+!/deploy/qq-markdown/README.md
+!/deploy/qq-markdown/install.cjs
+!/deploy/qq-markdown/reply.cjs
+!/deploy/qq-markdown/markdown.test.cjs
 
 # --- official bot code ---
 !/official-bot/official-ws-bridge.py
@@ -65,6 +69,7 @@
 # --- reviewed public sticker pack and reply guidance ---
 !/official-bot/install_sticker_pack.py
 !/official-bot/REPLY_STYLE.md
+!/official-bot/QQ_MARKDOWN_PROMPT.md
 !/official-bot/CONVERSATION.md
 !/official-bot/assets/openmoji-reactions/*.png
 !/official-bot/assets/openmoji-reactions/manifest.json

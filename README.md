@@ -1,5 +1,7 @@
 # MaxShenBi QQ 官方机器人（Grok Bot 专属版）
 
+让新机器人优先用 Markdown 排版群回复，见[通用提示与示例](official-bot/QQ_MARKDOWN_PROMPT.md)和 [OpenClaw 安装、验证及卸载](deploy/qq-markdown/README.md)。
+
 2026-10-28 更新：[消息格式、并发去重、例程约束与许可表情素材包](official-bot/REPLY_STYLE.md)。新增 20 张 OpenMoji 反应图及 20 个改字模板，可离线安装；真实群数据仍不入 Git。
 
 
